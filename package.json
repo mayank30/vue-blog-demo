@@ -5,9 +5,9 @@
   "author": "Nicolas Udy <dev@udy.io>",
   "private": true,
   "scripts": {
-    "dev": "node build/dev-server.js",
-    "start": "npm run dev",
-    "build": "node build/build.js",
+    "dev": "node init && node build/dev-server.js",
+    "start": "node init && npm run dev",
+    "build": "node init && node build/build.js",
     "lint": "eslint --ext .js,.vue src"
   },
   "dependencies": {
